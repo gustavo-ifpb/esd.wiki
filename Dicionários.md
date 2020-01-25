@@ -73,3 +73,17 @@ agenda['0001'].values()
 ```shell
 ['Maria Josefina', '83 8888 8888', 25, 1.55]
 ```
+
+### Percorrendo um dicionário
+Para percorrer os valores de um dicionário, você poderá utilizar o laço de repetição **for**. Lembre-se que ao percorrer um dicionário, você estará percorrendo por suas chaves.
+
+```python
+for k in agenda['0001']:
+   print(k)
+```
+```shell
+nome
+telefone
+idade
+altura
+```
