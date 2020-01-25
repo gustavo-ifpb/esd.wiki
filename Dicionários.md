@@ -1,0 +1,75 @@
+Dicionários são estruturas de dados do tipo chave-valor. Cada chave de um dicionário possui um valor associado que pode ser de qualquer tipo de dado, inclusive outro dicionário.
+
+### Criar um dicionário
+Para criar um dicionário vazio, basta atribuir à uma variável o valor {}.
+
+```python
+agenda = {}
+```
+
+Assim como em Listas, você também poderá criar um dicionário com elementos pré-definidos. Neste caso, nós iremos colocar dentro das chaves **{}** as nossas chaves e valores, onde cada conjunto de chave-valor estará separado por vírgulas. No exemplo abaixo, temos um conjunto de chaves e valores que representam os dados de um contato telefônico.
+
+```python
+contato = { 
+  'nome': 'Maria Josefina', 
+  'telefone': '88 8888 8888', 
+  'idade': 25, 
+  'altura': 1.55 
+}
+```
+
+### Adicionar uma chave-valor
+Para adicionar um novo valor à um dicionário, é preciso informar o valor da chave que estará associada ao valor informado. Sendo assim, nós informamos a nova chave entre colchetes **[]**, seguido do valor que será armazenado.
+
+> Uma chave deverá ser **única** no dicionário.
+
+```python
+agenda['0001'] = contato
+```
+
+No exemplo de código acima, nós estamos adicionando o dicionário **contato**, criado anteriormente, no dicionário **agenda**, definindo a chave '0001' para ele.
+
+### Atualizar o valor de uma chave
+Para atualizar o valor de uma chave, basta realizar a mesma operação feita para adicionar uma nova chave, porém com a diferença de que a chave já existe no dicionário.
+
+```python
+agenda['0001']['telefone'] = '83 8888 8888'
+```
+
+### Acessar um valor
+Para acessar um determinado valor de um dicionário, nós temos que pesquisar essa informação baseada na sua chave. Por exemplo, para imprimir o nome e telefone do contato Maria Josefina, é preciso executar o seguinte código.
+
+```python
+print(f"Nome: {agenda['0001']['nome']} ({agenda['0001']['telefone']})")
+```
+```shell
+Nome: Maria Josefina (83 8888 8888)
+```
+
+### Remover um chave-valor
+Para remover uma chave e seu respectivo valor de um dicionário, você pode utilizar dois comandos.
+
+```python
+agenda.pop('0001')
+del agenda['0001']
+```
+
+### Exibir todas as chaves
+Para exibir todas as chaves presentes no dicionário, é só utilizar o método **keys()**
+
+```python 
+agenda['0001'].keys()
+```
+```shell
+['nome', 'telefone', 'idade', 'altura']
+```
+
+### Exibir todas os valores
+Para exibir todas os valores presentes no dicionário, é só utilizar o método **values()**
+
+```python 
+agenda['0001'].values()
+```
+```shell
+['Maria Josefina', '83 8888 8888', 25, 1.55]
+```
