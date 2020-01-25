@@ -49,9 +49,13 @@ Nome: Maria Josefina (83 8888 8888)
 ### Remover um chave-valor
 Para remover uma chave e seu respectivo valor de um dicionário, você pode utilizar dois comandos.
 
+> Lembre-se que antes de remover uma chave, você deve verificar se a mesma está presente no dicionário. Para verificar se uma determinada chave está no dicionário, utilize a palavra reservada **in**
+
 ```python
-agenda.pop('0001')
-del agenda['0001']
+if '0001' in agenda:
+   agenda.pop('0001')
+if '0001' in agenda:
+   del agenda['0001']
 ```
 
 ### Exibir todas as chaves
