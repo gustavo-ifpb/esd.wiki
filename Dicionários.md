@@ -87,3 +87,16 @@ telefone
 idade
 altura
 ```
+
+Uma das formas de exibir todas as chaves e seus respectivos valores é percorrer pelas chaves e imprimir os valores armazenados na chave selecionada.
+
+```python
+for k in agenda['0001']:
+   print(f"{agenda['0001'][k]}: {agenda['0001'][k]}")
+```
+```shell
+nome: Maria Josefina
+telefone: 83 8888 8888
+idade: 25
+altura: 1.55
+```
