@@ -54,6 +54,7 @@ Para remover uma chave e seu respectivo valor de um dicionário, você pode util
 ```python
 if '0001' in agenda:
    agenda.pop('0001')
+
 if '0001' in agenda:
    del agenda['0001']
 ```
