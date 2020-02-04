@@ -105,3 +105,40 @@ telefone: 83 8888 8888
 idade: 25
 altura: 1.55
 ```
+
+***
+
+## Projeto
+
+#### Temas
+##### Tema #1 - Biblioteca
+O sistema proposto, deve ser capaz de gerenciar o cadastro de livros, alunos e empréstimos. O sistema deve respeitar os seguintes requisitos:
+* Cada *livro* deverá ter a informação do isbn, título, autores, ano de publicação e quantidade disponível;
+* Um aluno deve ter matrícula, nome, curso e ano;
+* O sistema deve saber quando um determinado livro está emprestado e por quem;
+* O sistema deve armazenar as informações em um ou mais dicionários.
+
+##### Tema #2 - Refeitório
+O sistema proposto, deve ser capaz de gerenciar o cadastro de alunos e refeições. O sistema deve respeitar os seguintes requisitos:
+* Um aluno deve ter matrícula, nome, curso e ano;
+* O sistema deve saber quando e qual refeição (almoço ou jantar) um determinado aluno realizou no refeitório;
+* O sistema deverá informar quantos alunos realizaram refeições no refeitório;
+* O sistema deve armazenar as informações em um ou mais dicionários.
+
+##### Tema #3 - Loja
+O sistema proposto, deve ser capaz de gerenciar o cadastro de produtos, clientes e vendas. O sistema deve respeitar os seguintes requisitos:
+* Cada produto deve ter um código de barras, nome e quantidade no estoque;
+* Um cliente deve ter cpf, nome e telefone;
+* O sistema deve ser capaz de realizar a venda de 0 ou mais produtos para um determinado cliente;
+* O sistema deve armazenar as informações em um ou mais dicionários.
+
+##### Tema #4 - Ônibus
+O sistema proposto, deve ser capaz de gerenciar o cadastro de alunos, ônibus e viagens. O sistema deve respeitar os seguintes requisitos:
+* Um aluno deve ter matrícula, nome, curso e ano;
+* Um ônibus deve ter uma placa, modelo e quantidade de passageiros;
+* Uma viagem é composta por uma data, um ônibus e seus passageiros;
+* O sistema deve armazenar as informações em um ou mais dicionários.
+
+#### Observações
+* Grupos de no máximo 4 integrantes (1 grupo de 5)
+* Entrega: 09/02/2020 (00h)
