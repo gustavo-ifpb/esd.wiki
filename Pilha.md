@@ -4,7 +4,7 @@ Pilha são estruturas de dados lineares, onde o último elemento adicionado na P
 
 Fonte: https://dev.to/rinsama77/data-structure-stack-and-queue-4ecd
 
-> Para simplificar as operações, iremos construir nossa Pilha utilizando uma variável do tipo Lista.
+> **Importante!** Para simplificar as operações, iremos construir nossa Pilha utilizando uma variável do tipo Lista.
 
 ### Criar uma pilha
 Para criar uma pilha vazia, basta atribuir à uma variável o valor [].
@@ -31,7 +31,7 @@ Para adicionar um novo elemento na pilha, iremos implementar o método push que 
 ```
 
 ### Desempilhar (pop)
-Para remover o elemento que está no topo da pilha, iremos implementar o método pop. Para isso, é necessário verificar se a mesma está vazia antes de remover o elemento que está no topo.
+Para remover o elemento que está no topo da pilha, iremos implementar o método pop retornando o elemento que foi removido.
 
 ```python
 ...
@@ -43,3 +43,5 @@ Para remover o elemento que está no topo da pilha, iremos implementar o método
 
 ...
 ```
+
+> Como o método pop() pode gerar uma excessão de IndexError caso a lista esteja vazia, então é importante que seja verificado o tamanho da lista antes de remover algum elemento.
