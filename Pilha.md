@@ -44,4 +44,4 @@ Para remover o elemento que está no topo da pilha, iremos implementar o método
 ...
 ```
 
-> Como o método pop() pode gerar uma excessão de IndexError caso a lista esteja vazia, então é importante que seja verificado o tamanho da lista antes de remover algum elemento.
+> **Importante!** Como o método pop() pode gerar uma excessão de IndexError caso a lista esteja vazia, então é importante que seja verificado o tamanho da lista antes de remover algum elemento.
